@@ -45,3 +45,5 @@ function setLang(l){lang=l;document.documentElement.lang=l;document.documentElem
 document.getElementById('langBtn').onclick=function(){setLang(lang==='ar'?'en':'ar');};var tb=document.getElementById('themeBtn');function setTheme(d){document.body.classList.toggle('dark',d);tb.textContent=d?'☀️ Light Mode':'🌙 Dark Mode';store.set('theme',d?'dark':'light');}tb.onclick=function(){setTheme(!document.body.classList.contains('dark'));};
 setTheme(store.get('theme')==='dark');setLang(lang);['coulBtn','fieldBtn','capBtn','ohmBtn','magBtn'].forEach(function(id){document.getElementById(id).click();});
 </script></body></html>
+
+<script src="https://kingdomofcyber1.github.io/deskscan-chemistry-showcase/i18n.js"></script>
