@@ -12,3 +12,15 @@ Study notes and chapter pages for general physics, maintained by Ali Zahran.
 - [Moving charge](chapter_6_moving_charge.html)
 - [Magnetism](chapter_9_magnetism.html)
 - [Magnetic field force](chapter_10_magnetic_field_force.html)
+
+## Live site
+
+https://kingdomofcyber1.github.io/General-Physics-/
+
+## Roadmap
+
+- [ ] Arabic/English toggle consistency across chapters
+- [ ] Flashcards/quiz per chapter
+- [ ] Mobile/accessibility pass
+
+Original study summaries only; beginner project built with AI assistance.
